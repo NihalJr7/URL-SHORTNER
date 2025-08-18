@@ -10,6 +10,6 @@ build
 
 # environment
 BACKEND/.env
-
+FRONTEND/.env
 # misc
 .DS_Store
