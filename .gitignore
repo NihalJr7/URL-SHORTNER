@@ -1,0 +1,15 @@
+# dependencies
+node_modules
+BACKEND/node_modules
+FRONTEND/node_modules
+
+# build
+dist
+FRONTEND/dist
+build
+
+# environment
+BACKEND/.env
+
+# misc
+.DS_Store
